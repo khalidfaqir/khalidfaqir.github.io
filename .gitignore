@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.astro/
+.tools/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# Preserve the earlier prototype locally, never publish it as production source.
+/index.html
+/404.html
+/about/
+/work/
+/writeups/
+/cv/
+/privacy/
+/assets/
+/favicon.svg
+/robots.txt
